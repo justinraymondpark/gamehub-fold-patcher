@@ -1,0 +1,39 @@
+{
+  "profile": "gamehub-6.1.1-pcengine-101-2",
+  "host": {
+    "package": "com.xiaoji.egggame",
+    "version_name": "6.1.1",
+    "version_code": 123,
+    "size": 76715233,
+    "sha256": "664037e338bc84a815f1b84747fe1d647b96664604107413656291ea645a3fc1",
+    "md5": "bdbf223c9f36bbd862fa39c6a2841a60",
+    "certificate_sha256": "f6dc89251d2edf60c5721524d59f2dc6373825a73b1b81d031cafeeff31c9775"
+  },
+  "plugin": {
+    "package": "com.xiaoji.egggame.plugin.pcengine",
+    "version_name": "101-2",
+    "version_code": 101,
+    "schema_version": 2,
+    "abi": "arm64-v8a",
+    "size": 22798157,
+    "sha256": "a46269a9d35f64c941c1299b41d74fc8f0d6f27e17eee4f35d62d71ca483978f",
+    "md5": "286251313e6dc3267d0a0625ca446f8e",
+    "certificate_sha256": "f6dc89251d2edf60c5721524d59f2dc6373825a73b1b81d031cafeeff31c9775"
+  },
+  "output": {
+    "package": "com.xiaoji.egggame.portrait",
+    "app_name": "GameHub Fold",
+    "base_version_code": 123000,
+    "version_name_prefix": "6.1.1-fold-r",
+    "default_panel_ratio": 0.60
+  },
+  "tools": {
+    "apktool_version": "2.12.1",
+    "apktool_sha256": "66cf4524a4a45a7f56567d08b2c9b6ec237bcdd78cee69fd4a59c8a0243aeafa",
+    "apktool_url": "https://github.com/iBotPeaches/Apktool/releases/download/v2.12.1/apktool_2.12.1.jar",
+    "android_platform": "android-36",
+    "android_build_tools": "36.0.0",
+    "java_major": 17,
+    "python_minimum": "3.10"
+  }
+}

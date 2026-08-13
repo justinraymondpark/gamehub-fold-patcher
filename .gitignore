@@ -1,0 +1,53 @@
+# User-supplied proprietary inputs and generated outputs
+inputs/*
+!inputs/README.md
+dist/*
+!dist/README.md
+work/
+.tools/
+
+# Signing material and local configuration
+private/
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.jceks
+
+# Android/vendor binaries must never enter source control
+*.apk
+*.apks
+*.aab
+*.idsig
+*.dex
+*.arsc
+*.so
+*.jar
+*.class
+*.smali
+*.zip
+*.7z
+*.rar
+*.tar.*
+
+# Diagnostic and backup material
+*.log
+*.tar
+*.tgz
+*.bak
+*.backup
+*.db
+*.sqlite
+*.xml.tmp
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.iml
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
